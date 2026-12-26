@@ -61,4 +61,4 @@ The following was derived from Bilge-embedding-1B and changed:
 ## Links
 
 - Code: https://github.com/mAliAytekin/kucukdil-360m
-- Paper: <arXiv link>
+- Paper: forthcoming on arXiv

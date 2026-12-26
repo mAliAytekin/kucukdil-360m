@@ -18,7 +18,7 @@ tags:
 - continued-pretraining
 ---
 
-<!-- TODO before publishing: replace the citation below. -->
+<!-- TODO after arXiv: add the paper link and a citation section. -->
 
 # kucukdil-360m: SmolLM2-360M with a Turkish vocabulary
 
@@ -89,16 +89,5 @@ The following was derived from Bilge-embedding-1B and changed:
 ## Links
 
 - Code, data split and all results: https://github.com/mAliAytekin/kucukdil-360m
-- Paper: <arXiv link>
+- Paper: forthcoming on arXiv
 - Untrained starting point (after the tokenizer swap, before training): [mAliAytekin/kucukdil-360m-init](https://huggingface.co/mAliAytekin/kucukdil-360m-init)
-
-## Citation
-
-```bibtex
-@misc{<key>,
-  title  = {Borrowing a Turkish model's vocabulary: tokenizer and embedding transfer to SmolLM2-360M},
-  author = {<authors>},
-  year   = {<year>},
-  note   = {<arXiv id>}
-}
-```

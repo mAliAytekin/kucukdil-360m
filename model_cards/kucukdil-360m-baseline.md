@@ -15,7 +15,7 @@ tags:
 - baseline
 ---
 
-<!-- TODO before publishing: replace the citation below. -->
+<!-- TODO after arXiv: add the paper link and a citation section. -->
 
 # kucukdil-360m-baseline: SmolLM2-360M, Turkish continued pretraining (baseline)
 
@@ -66,4 +66,4 @@ These are the scores of this checkpoint (seed 0). The paper reports means over t
 ## Links
 
 - Code, data split and all results: https://github.com/mAliAytekin/kucukdil-360m
-- Paper: <arXiv link>
+- Paper: forthcoming on arXiv
