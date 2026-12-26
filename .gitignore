@@ -1,0 +1,26 @@
+# Large or third-party files: models go to Hugging Face, data and downloads are re-created by the notebook
+models/
+tokenizers/
+downloads/
+data/
+hf/
+*.safetensors
+*.bin
+*.npy
+
+# Old notebook versions (superseded by kucukdil.ipynb)
+olds/
+
+# Secrets
+.env
+*.token
+
+# Python and Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# macOS
+.DS_Store

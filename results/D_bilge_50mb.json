@@ -1,0 +1,92 @@
+{
+  "bpb_tr": {
+    "bpb": 1.3941600572149713,
+    "n": 1000
+  },
+  "bpb_en": {
+    "bpb": 1.2191211830506685,
+    "n": 500
+  },
+  "turblimp": {
+    "acc": 0.7217772215269086,
+    "acc_length_matched": 0.6156329596553567,
+    "shorter_sentence_heuristic": 0.36795994993742176,
+    "n": 15980,
+    "by_phenomenon": {
+      "anaphor_agreement": 0.5272727272727272,
+      "argument_structure_ditransitive": 0.696,
+      "argument_structure_transitive": 0.404,
+      "binding": 0.409,
+      "determiners": 0.632,
+      "ellipsis": 0.085,
+      "irregular_forms": 1.0,
+      "island_effects": 0.982,
+      "nominalization": 0.873,
+      "npi_licensing": 0.96,
+      "passives": 1.0,
+      "quantifiers": 1.0,
+      "relative_clauses": 0.535,
+      "scrambling": 0.961,
+      "subject_agreement": 0.624,
+      "suspended_affixation": 0.861
+    },
+    "by_phenomenon_length_matched": {
+      "anaphor_agreement": 0.5830508474576271,
+      "argument_structure_ditransitive": 0.7178571428571429,
+      "argument_structure_transitive": 0.35625,
+      "ellipsis": 0.085,
+      "irregular_forms": 1.0,
+      "scrambling": 0.9606060606060606,
+      "subject_agreement": 0.6066666666666667
+    }
+  },
+  "hellaswag_tr": {
+    "acc": 0.29343629343629346,
+    "acc_norm": 0.31467181467181465,
+    "stderr": 0.011780201300439164,
+    "n": 1554,
+    "chance": 0.25
+  },
+  "arc_tr": {
+    "acc": 0.19965870307167236,
+    "acc_norm": 0.2380546075085324,
+    "stderr": 0.012440459266091112,
+    "n": 1172,
+    "chance": 0.25015642775881686
+  },
+  "arc_en": {
+    "acc": 0.2841296928327645,
+    "acc_norm": 0.3046075085324232,
+    "stderr": 0.013443783034736251,
+    "n": 1172,
+    "chance": 0.25015642775881686
+  },
+  "piqa_tr": {
+    "acc": 0.5478781284004353,
+    "acc_norm": 0.5233949945593036,
+    "stderr": 0.01164987669003962,
+    "n": 1838,
+    "chance": 0.5
+  },
+  "piqa_en": {
+    "acc": 0.6229597388465724,
+    "acc_norm": 0.6158868335146899,
+    "stderr": 0.011345073226596324,
+    "n": 1838,
+    "chance": 0.5
+  },
+  "belebele_tr": {
+    "acc": 0.29777777777777775,
+    "acc_norm": 0.2966666666666667,
+    "stderr": 0.015226276832267288,
+    "n": 900,
+    "chance": 0.25
+  },
+  "belebele_en": {
+    "acc": 0.3433333333333333,
+    "acc_norm": 0.3388888888888889,
+    "stderr": 0.015777734307017146,
+    "n": 900,
+    "chance": 0.25
+  }
+}
