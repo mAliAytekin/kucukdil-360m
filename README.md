@@ -28,6 +28,8 @@ Control arms show where the gain comes from:
 | `scripts/prepare_hf.py` | Builds the Hugging Face release folders from the trained models. |
 | `model_cards/` | Model cards of the released models. |
 | `third_party/bilge/` | License, NOTICE and naming policy of Bilge-embedding-1B, copied into the Bilge-derived releases. |
+| `PROMPT.md` | A prompt (in Turkish) that rebuilds the whole project with an AI coding agent. |
+| `CLAUDE.md` | Working notes for Claude Code: invariants, arm names, licensing rules. |
 | `LICENSE` | MIT license for the code. |
 
 **Files in `results/`:**
