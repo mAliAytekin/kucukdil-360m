@@ -61,7 +61,7 @@ Training and evaluation run only in Colab; there is no local training environmen
 - **Regenerate the release folders:** `python3 scripts/prepare_hf.py`. Then upload with `hf upload mAliAytekin/<repo> hf/<repo>`; the user runs this.
 - **Change a number in the README or a card:** recompute it from `results/*.json` or `results/ozet_tablosu.csv`. Never type numbers from memory. Seed-0 numbers belong in the model cards; 3-seed means belong in the README and the paper.
 - **Recompute a comparison:** load the per-item `ornek` arrays of both arms, average them over the common seeds, and use `bootstrap_fark` from notebook section 10.
-- **Open placeholders:** arXiv id and citation (`<key>`, `<authors>`, `<year>`, `<arXiv id>`) in the README and the cards.
+- **After arXiv:** add the paper link and a citation section to the README and the three model cards (they say "forthcoming on arXiv" for now), then rerun `prepare_hf.py` and re-upload the cards.
 
 ## Writing
 

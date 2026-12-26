@@ -108,16 +108,9 @@ This project is not affiliated with, endorsed, tested or certified by TÜBİTAK 
 
 `third_party/bilge/` holds Bilge-embedding-1B's `LICENSE`, `NOTICE` and `TRADEMARK.md` (naming policy), as published in December 2026. `scripts/prepare_hf.py` copies them into each Bilge-derived release, as Apache-2.0 §4 requires. TÜBİTAK may update the naming policy at [bilge.gov.tr/license](https://bilge.gov.tr/license); check it before a new release.
 
-## Citation
+## Paper
 
-```bibtex
-@misc{<key>,
-  title  = {Borrowing a Turkish model's vocabulary: tokenizer and embedding transfer to SmolLM2-360M},
-  author = {<authors>},
-  year   = {<year>},
-  note   = {<arXiv id>}
-}
-```
+The paper is forthcoming on arXiv. A link and a citation entry will be added here once it is out.
 
 ---
 
