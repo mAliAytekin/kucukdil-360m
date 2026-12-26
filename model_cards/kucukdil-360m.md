@@ -18,7 +18,7 @@ tags:
 - continued-pretraining
 ---
 
-<!-- TODO before publishing: replace <user> and the citation below. -->
+<!-- TODO before publishing: replace the citation below. -->
 
 # kucukdil-360m: SmolLM2-360M with a Turkish vocabulary
 
@@ -43,7 +43,7 @@ This model is not made, endorsed, tested or certified by TÜBİTAK or TÜBİTAK 
 ```python
 from transformers import AutoModelForCausalLM, AutoTokenizer
 
-repo = "<user>/kucukdil-360m"
+repo = "mAliAytekin/kucukdil-360m"
 tok = AutoTokenizer.from_pretrained(repo)
 model = AutoModelForCausalLM.from_pretrained(repo)
 
@@ -61,7 +61,7 @@ All scores are from model log-probabilities. Multiple-choice tasks use acc_norm:
 | Model | BPB TR ↓ | TurBLiMP | HellaSwag-TR | ARC-TR | PIQA-TR | Belebele-TR |
 | --- | --- | --- | --- | --- | --- | --- |
 | SmolLM2-360M (original) | 1.774 | .525 | .338 | .255 | .506 | .311 |
-| Same training, original tokenizer ([baseline](https://huggingface.co/<user>/kucukdil-360m-baseline)) | 1.082 | .872 | .407 | .230 | .554 | .296 |
+| Same training, original tokenizer ([baseline](https://huggingface.co/mAliAytekin/kucukdil-360m-baseline)) | 1.082 | .872 | .407 | .230 | .554 | .296 |
 | **This model** | **1.015** | **.889** | **.470** | **.293** | **.587** | **.326** |
 
 | Model | BPB EN ↓ | ARC-EN | PIQA-EN | Belebele-EN |
@@ -88,9 +88,9 @@ The following was derived from Bilge-embedding-1B and changed:
 
 ## Links
 
-- Code, data split and all results: https://github.com/<user>/kucukdil-360m
+- Code, data split and all results: https://github.com/mAliAytekin/kucukdil-360m
 - Paper: <arXiv link>
-- Untrained starting point (after the tokenizer swap, before training): [<user>/kucukdil-360m-init](https://huggingface.co/<user>/kucukdil-360m-init)
+- Untrained starting point (after the tokenizer swap, before training): [mAliAytekin/kucukdil-360m-init](https://huggingface.co/mAliAytekin/kucukdil-360m-init)
 
 ## Citation
 

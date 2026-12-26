@@ -17,7 +17,7 @@ The files in models/ are left untouched. For each release, this script writes hf
 Usage (from the repository root, standard library only):
     python scripts/prepare_hf.py
 Then upload one folder per repository, e.g.:
-    hf upload <user>/kucukdil-360m hf/kucukdil-360m
+    hf upload mAliAytekin/kucukdil-360m hf/kucukdil-360m
 """
 import json
 import os

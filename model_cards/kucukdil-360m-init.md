@@ -13,7 +13,7 @@ tags:
 - vocabulary-adaptation
 ---
 
-<!-- TODO before publishing: replace <user> below. -->
+
 
 # kucukdil-360m-init: SmolLM2-360M with a Turkish vocabulary, untrained starting point
 
@@ -23,7 +23,7 @@ tags:
 
 This is SmolLM2-360M right after its tokenizer was swapped for a Turkish one, before any training. **It is not a usable model on its own.** It is weaker than the original SmolLM2 in both Turkish and English. It is released as a starting point for your own Turkish continued pretraining.
 
-The trained version is [<user>/kucukdil-360m](https://huggingface.co/<user>/kucukdil-360m).
+The trained version is [mAliAytekin/kucukdil-360m](https://huggingface.co/mAliAytekin/kucukdil-360m).
 
 This model is not made, endorsed, tested or certified by TÜBİTAK or TÜBİTAK BİLGEM. It is derived from [BILGEM-AI/Bilge-embedding-1B](https://huggingface.co/BILGEM-AI/Bilge-embedding-1B) and is distributed under that model's license, bilge-community-1.0 (see `LICENSE`, `NOTICE` and `TRADEMARK.md`). The license includes an acceptable-use policy. Models you train from this one must follow the same license, including its naming and attribution terms.
 
@@ -60,5 +60,5 @@ The following was derived from Bilge-embedding-1B and changed:
 
 ## Links
 
-- Code: https://github.com/<user>/kucukdil-360m
+- Code: https://github.com/mAliAytekin/kucukdil-360m
 - Paper: <arXiv link>

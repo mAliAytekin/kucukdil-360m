@@ -15,11 +15,11 @@ tags:
 - baseline
 ---
 
-<!-- TODO before publishing: replace <user> and the citation below. -->
+<!-- TODO before publishing: replace the citation below. -->
 
 # kucukdil-360m-baseline: SmolLM2-360M, Turkish continued pretraining (baseline)
 
-This is SmolLM2-360M trained further on Turkish text with its own tokenizer. It is the baseline of the paper *Borrowing a Turkish model's vocabulary: tokenizer and embedding transfer to SmolLM2-360M*. Use it to compare against [<user>/kucukdil-360m](https://huggingface.co/<user>/kucukdil-360m), which received the same training after a tokenizer swap.
+This is SmolLM2-360M trained further on Turkish text with its own tokenizer. It is the baseline of the paper *Borrowing a Turkish model's vocabulary: tokenizer and embedding transfer to SmolLM2-360M*. Use it to compare against [mAliAytekin/kucukdil-360m](https://huggingface.co/mAliAytekin/kucukdil-360m), which received the same training after a tokenizer swap.
 
 It is a small base model for research. It is not instruction-tuned and not meant for chat.
 
@@ -34,7 +34,7 @@ It is a small base model for research. It is not instruction-tuned and not meant
 ```python
 from transformers import AutoModelForCausalLM, AutoTokenizer
 
-repo = "<user>/kucukdil-360m-baseline"
+repo = "mAliAytekin/kucukdil-360m-baseline"
 tok = AutoTokenizer.from_pretrained(repo)
 model = AutoModelForCausalLM.from_pretrained(repo)
 
@@ -65,5 +65,5 @@ These are the scores of this checkpoint (seed 0). The paper reports means over t
 
 ## Links
 
-- Code, data split and all results: https://github.com/<user>/kucukdil-360m
+- Code, data split and all results: https://github.com/mAliAytekin/kucukdil-360m
 - Paper: <arXiv link>

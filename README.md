@@ -86,9 +86,9 @@ The notebook downloads only the config, tokenizer and weights of Bilge-embedding
 
 | Model | What it is |
 | --- | --- |
-| [`<user>/kucukdil-360m`](https://huggingface.co/<user>/kucukdil-360m) | Main model: tokenizer and embedding transfer + continued pretraining (D-compute, seed 0) |
-| [`<user>/kucukdil-360m-baseline`](https://huggingface.co/<user>/kucukdil-360m-baseline) | Baseline: continued pretraining with the original tokenizer (B, seed 0) |
-| [`<user>/kucukdil-360m-init`](https://huggingface.co/<user>/kucukdil-360m-init) | Untrained starting point after the tokenizer swap (C-Bilge) |
+| [`mAliAytekin/kucukdil-360m`](https://huggingface.co/mAliAytekin/kucukdil-360m) | Main model: tokenizer and embedding transfer + continued pretraining (D-compute, seed 0) |
+| [`mAliAytekin/kucukdil-360m-baseline`](https://huggingface.co/mAliAytekin/kucukdil-360m-baseline) | Baseline: continued pretraining with the original tokenizer (B, seed 0) |
+| [`mAliAytekin/kucukdil-360m-init`](https://huggingface.co/mAliAytekin/kucukdil-360m-init) | Untrained starting point after the tokenizer swap (C-Bilge) |
 
 In the released tokenizers, every input starts with the document separator the model saw in training. Take the models from Hugging Face, not from the notebook's raw output; `scripts/prepare_hf.py` explains the difference.
 
