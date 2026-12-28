@@ -34,7 +34,7 @@ This model is not made, endorsed, tested or certified by TÜBİTAK or TÜBİTAK 
 
 ## How it was made
 
-1. **Tokenizer.** The BİLGE tokenizer (byte-level BPE, about 144k tokens) is pruned to 49,152 tokens, the size of SmolLM2's vocabulary. The parameter count is therefore unchanged. Turkish text needs 1.64 tokens per word, against 3.80 with SmolLM2's own tokenizer.
+1. **Tokenizer.** The Bilge tokenizer (byte-level BPE, about 144k tokens) is pruned to 49,152 tokens, the size of SmolLM2's vocabulary. The parameter count is therefore unchanged. Turkish text needs 1.64 tokens per word, against 3.80 with SmolLM2's own tokenizer.
 2. **Embeddings.** About 15,400 tokens exist in both vocabularies and keep their SmolLM2 embeddings. Each of the other tokens gets a sparsemax-weighted mix of the SmolLM2 embeddings of its 50 nearest shared tokens. Nearness is measured in the input-embedding space of Bilge-embedding-1B. This is FOCUS-style initialisation with a Turkish model's embeddings in place of fastText vectors.
 3. **Continued pretraining.** 239.5M tokens (7,309 steps of 32 × 1,024 tokens) of Turkish FineWeb-2, with 10% English FineWeb-Edu replay. The transformer body is frozen for the first 10% of steps. The run took 78 minutes on one A100 80 GB.
 
@@ -76,7 +76,7 @@ These are the scores of this checkpoint (seed 0). The paper reports means over t
 
 - **Small and briefly trained.** Generated text is often repetitive or wrong. Do not rely on it for facts.
 - **English got worse.** English is still weaker than in the original SmolLM2, even with 10% English replay.
-- **Translated benchmarks.** HellaSwag-TR, ARC-TR and PIQA-TR are translations. ARC-TR and Belebele-TR stay close to chance (0.25).
+- **Benchmarks.** ARC-TR and PIQA-TR are translations; ARC-TR was translated automatically. HellaSwag-TR is built from Turkish source texts, with distractors written by a language model. ARC-TR and Belebele-TR stay close to chance (0.25).
 - **Web data.** The training text is filtered web data and carries its biases.
 
 ## Changes to Bilge files

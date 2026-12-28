@@ -84,9 +84,9 @@ Türkçe neredeyse hiç görmemiş küçük bir dil modeline, Türkçe için eğ
 
    | Belirteçleyici | Türkçe | İngilizce |
    |---|---|---|
-   | SmolLM2 | 3,80 | 1,38 |
-   | Bilge (tam) | 1,53 | 1,30 |
-   | Bilge (budanmış) | 1,64 | 1,45 |
+   | SmolLM2 | 3,80 | 1,37 |
+   | Bilge (tam) | 1,53 | 1,29 |
+   | Bilge (budanmış) | 1,64 | 1,46 |
 
 ## 2. Gömme başlatma (C kolları)
 

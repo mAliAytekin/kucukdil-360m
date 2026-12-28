@@ -59,3 +59,23 @@ PIQA TR,0.573,0.587,0.014,"[-0.001, +0.027]",0.081,fark yok,1,D_focus_esit_hesap
 PIQA EN,0.672,0.669,-0.003,"[-0.014, +0.009]",0.702,fark yok,1,D_focus_esit_hesap,D_bilge_esit_hesap
 Belebele TR,0.318,0.326,0.008,"[-0.011, +0.028]",0.440,fark yok,1,D_focus_esit_hesap,D_bilge_esit_hesap
 Belebele EN,0.347,0.349,0.002,"[-0.014, +0.019]",0.857,fark yok,1,D_focus_esit_hesap,D_bilge_esit_hesap
+BPB TR (düşük iyi),1.082,1.08,-0.002,"[-0.005, +0.001]",0.222,fark yok,1,B_500mb,D_rastgele_esit_hesap
+BPB EN (düşük iyi),1.051,0.923,-0.128,"[-0.132, -0.123]",<0.001,sağ iyi,1,B_500mb,D_rastgele_esit_hesap
+TurBLiMP uzunluk-eşit,0.872,0.87,-0.001,"[-0.011, +0.008]",0.798,fark yok,1,B_500mb,D_rastgele_esit_hesap
+HellaSwag TR,0.407,0.416,0.009,"[-0.012, +0.031]",0.377,fark yok,1,B_500mb,D_rastgele_esit_hesap
+ARC TR,0.23,0.24,0.01,"[-0.012, +0.034]",0.383,fark yok,1,B_500mb,D_rastgele_esit_hesap
+ARC EN,0.305,0.317,0.013,"[-0.009, +0.036]",0.293,fark yok,1,B_500mb,D_rastgele_esit_hesap
+PIQA TR,0.554,0.569,0.014,"[-0.006, +0.034]",0.162,fark yok,1,B_500mb,D_rastgele_esit_hesap
+PIQA EN,0.639,0.67,0.03,"[+0.011, +0.050]",<0.001,sağ iyi,1,B_500mb,D_rastgele_esit_hesap
+Belebele TR,0.296,0.321,0.026,"[-0.003, +0.053]",0.098,fark yok,1,B_500mb,D_rastgele_esit_hesap
+Belebele EN,0.324,0.356,0.031,"[+0.001, +0.060]",0.047,sağ iyi,1,B_500mb,D_rastgele_esit_hesap
+BPB TR (düşük iyi),1.082,1.029,-0.053,"[-0.056, -0.050]",<0.001,sağ iyi,1,B_500mb,D_focus_esit_hesap
+BPB EN (düşük iyi),1.051,0.92,-0.13,"[-0.135, -0.126]",<0.001,sağ iyi,1,B_500mb,D_focus_esit_hesap
+TurBLiMP uzunluk-eşit,0.872,0.872,0.0,"[-0.009, +0.010]",0.938,fark yok,1,B_500mb,D_focus_esit_hesap
+HellaSwag TR,0.407,0.449,0.042,"[+0.022, +0.063]",<0.001,sağ iyi,1,B_500mb,D_focus_esit_hesap
+ARC TR,0.23,0.266,0.037,"[+0.014, +0.061]",0.003,sağ iyi,1,B_500mb,D_focus_esit_hesap
+ARC EN,0.305,0.323,0.018,"[-0.003, +0.040]",0.120,fark yok,1,B_500mb,D_focus_esit_hesap
+PIQA TR,0.554,0.573,0.019,"[-0.001, +0.039]",0.063,fark yok,1,B_500mb,D_focus_esit_hesap
+PIQA EN,0.639,0.672,0.033,"[+0.013, +0.051]",<0.001,sağ iyi,1,B_500mb,D_focus_esit_hesap
+Belebele TR,0.296,0.318,0.022,"[-0.009, +0.049]",0.170,fark yok,1,B_500mb,D_focus_esit_hesap
+Belebele EN,0.324,0.347,0.022,"[-0.009, +0.052]",0.150,fark yok,1,B_500mb,D_focus_esit_hesap

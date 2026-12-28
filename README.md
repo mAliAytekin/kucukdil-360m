@@ -2,9 +2,9 @@
 
 Code and results for the paper *Borrowing a Turkish model's vocabulary: tokenizer and embedding transfer to SmolLM2-360M*. *(Türkçe özet aşağıda.)*
 
-SmolLM2-360M was trained with almost no Turkish. Its tokenizer splits Turkish into 3.80 tokens per word. We give it the tokenizer of BİLGE (TÜBİTAK BİLGEM), pruned to SmolLM2's vocabulary size of 49,152 tokens. The new token embeddings are borrowed from [Bilge-embedding-1B](https://huggingface.co/BILGEM-AI/Bilge-embedding-1B). We then compare this model with plain continued pretraining under the original tokenizer, at equal compute.
+SmolLM2-360M was trained with almost no Turkish. Its tokenizer splits Turkish into 3.80 tokens per word. We give it the tokenizer of Bilge (TÜBİTAK BİLGEM), pruned to SmolLM2's vocabulary size of 49,152 tokens. The new token embeddings are borrowed from [Bilge-embedding-1B](https://huggingface.co/BILGEM-AI/Bilge-embedding-1B). We then compare this model with plain continued pretraining under the original tokenizer, with the same number of training tokens and steps.
 
-**Main result.** Both models train on 239.5M tokens. The transferred model beats the original-tokenizer baseline on all six Turkish measures. Results are means over three seeds; every difference is significant in a paired bootstrap (p ≤ 0.025).
+**Main result.** Both models train on 239.5M tokens. The transferred model beats the original-tokenizer baseline on all six Turkish measures. Results are means over three seeds; every difference is significant in an item-level paired bootstrap without multiple-comparison correction (p ≤ 0.025). On raw TurBLiMP accuracy over all pairs, the baseline leads (0.898 vs 0.889); the table uses the length-matched subset.
 
 | Model | BPB TR ↓ | TurBLiMP | HellaSwag-TR | ARC-TR | PIQA-TR | Belebele-TR | BPB EN ↓ |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12,11 +12,11 @@ SmolLM2-360M was trained with almost no Turkish. Its tokenizer splits Turkish in
 | Continued pretraining, original tokenizer | 1.082 | .874 | .404 | .234 | .551 | .293 | 1.050 |
 | **Tokenizer + embedding transfer** | **1.015** | **.886** | **.467** | **.289** | **.592** | **.323** | 0.924 |
 
-Control arms show where the gain comes from:
+The control arms point to where the gain comes from:
 
-- **The tokenizer swap alone gives no Turkish gain.** With random new embeddings, no Turkish measure differs from the baseline.
-- **The swap does protect English.** It roughly halves the rise in English BPB.
-- **The Turkish gain comes from the borrowed embeddings.** Bilge-space initialisation beats FOCUS-style fastText initialisation on most Turkish measures; fastText recovers only part of the gain, random initialisation none of it.
+- **With random new embeddings, the transfer shows no significant Turkish gain.** No Turkish measure differs significantly from the baseline.
+- **The Turkish gain depends on how the new embeddings are initialised.** Bilge-space initialisation beats FOCUS-style fastText initialisation on four of six Turkish measures. fastText recovers part of the gain; random initialisation shows none.
+- **Transferred models lose less English.** The rise in English BPB is roughly halved with every initialisation. We cannot fully separate the cause: under the same token budget the transferred arms also see more English replay tokens (about 11% of training tokens vs about 5%, estimated), and their body is frozen for the first 10% of steps.
 
 ## Repository
 
@@ -37,7 +37,7 @@ Control arms show where the gain comes from:
 | File | Contents |
 | --- | --- |
 | `ozet_tablosu.csv` | Summary table: mean score of every arm on every measure. |
-| `karsilastirmalar.csv` | Paired bootstrap comparisons: difference, 95% interval, p-value. |
+| `karsilastirmalar.csv` | Paired bootstrap comparisons (8 comparisons × 10 measures = 80 tests): difference, 95% interval, p-value. |
 | `egitim_maliyeti.csv` | Text, tokens, steps and A100 minutes per training run. |
 | `baslangic_duzeltmesi.csv` | Score change from the start-token fix, per run. |
 | `egriler.png` | Held-out BPB during training. These curves were measured before the start-token fix. |
@@ -49,7 +49,7 @@ Each `<arm>.json` holds per-item scores (`ornek`), so every comparison can be re
 | File name | Paper | What it is |
 | --- | --- | --- |
 | `A` | A | Original SmolLM2-360M |
-| `C_bilge`, `C_focus`, `C_rastgele`, `C_fvt` | C | Pruned BİLGE tokenizer + new embeddings, untrained |
+| `C_bilge`, `C_focus`, `C_rastgele`, `C_fvt` | C | Pruned Bilge tokenizer + new embeddings, untrained |
 | `B_500mb` | B | Original tokenizer, 500 MB Turkish |
 | `D_bilge_500mb` | D-text | Transfer, same 500 MB text as B |
 | `D_bilge_esit_hesap` | D-compute | Transfer, same token count as B (primary comparison) |
@@ -98,7 +98,7 @@ In the released tokenizers, every input starts with the document separator the m
 
 - **Code** (the notebook and `scripts/`): [MIT](LICENSE).
 - **Baseline model:** Apache-2.0, like SmolLM2.
-- **Models with the pruned BİLGE tokenizer** (`kucukdil-360m`, `kucukdil-360m-init`): derived from Bilge-embedding-1B and distributed under its license, bilge-community-1.0. That license is Apache-2.0 with additional terms on naming, attribution, endorsement and acceptable use.
+- **Models with the pruned Bilge tokenizer** (`kucukdil-360m`, `kucukdil-360m-init`): derived from Bilge-embedding-1B and distributed under its license, bilge-community-1.0. That license is Apache-2.0 with additional terms on naming, attribution, endorsement and acceptable use.
 
 > **Built with Bilge** — [https://bilge.gov.tr/license](https://bilge.gov.tr/license)
 >
@@ -116,8 +116,8 @@ The paper is forthcoming on arXiv. A link and a citation entry will be added her
 
 ## Türkçe özet
 
-Bu depo, Türkçe görmemiş SmolLM2-360M modeline TÜBİTAK BİLGEM'in BİLGE belirteçleyicisini aktaran deneyin kodunu ve sonuçlarını içerir. Belirteçleyici 49.152 belirtece budandı. Yeni belirteçlerin gömmeleri Bilge-embedding-1B'den ödünç alındı.
+Bu depo, Türkçeyi çok az görmüş SmolLM2-360M modeline TÜBİTAK BİLGEM'in Bilge belirteçleyicisini aktaran deneyin kodunu ve sonuçlarını içerir. Belirteçleyici 49.152 belirtece budandı. Yeni belirteçlerin gömmeleri Bilge-embedding-1B'den ödünç alındı.
 
-Aynı hesaplama bütçesinde aktarılan model, kendi belirteçleyicisiyle eğitilen modeli altı Türkçe ölçümün hepsinde geçer. Kontrol kolları şunu gösterir: Türkçe kazanç ödünç alınan gömmelerden gelir, belirteçleyici değişimi ise İngilizce BPB kaybını yaklaşık yarıya indirir.
+Aynı eğitim bütçesinde (aynı belirteç ve adım sayısı) aktarılan model, kendi belirteçleyicisiyle eğitilen modeli altı Türkçe ölçümün hepsinde geçer. Kontrol kollarına göre Türkçe kazanç büyük ölçüde yeni gömmelerin başlatılma biçimine bağlıdır: rastgele gömmelerle anlamlı bir kazanç görülmez. Aktarılan modellerde İngilizce BPB artışı da yaklaşık yarıya iner; bunun nedeni kesin olarak ayrılamadı.
 
 Deneyin tamamı `kucukdil.ipynb` defterindedir ve Türkçe açıklamalıdır. Defter Colab'da A100 ile baştan sona çalıştırılır.

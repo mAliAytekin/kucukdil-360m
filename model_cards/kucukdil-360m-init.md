@@ -29,7 +29,7 @@ This model is not made, endorsed, tested or certified by TÜBİTAK or TÜBİTAK 
 
 ## How it was made
 
-- **Tokenizer.** The BİLGE tokenizer is pruned to 49,152 tokens, the size of SmolLM2's vocabulary. Turkish text needs 1.64 tokens per word, against 3.80 with SmolLM2's own tokenizer.
+- **Tokenizer.** The Bilge tokenizer is pruned to 49,152 tokens, the size of SmolLM2's vocabulary. Turkish text needs 1.64 tokens per word, against 3.80 with SmolLM2's own tokenizer.
 - **Shared tokens.** About 15,400 tokens exist in both vocabularies and keep their SmolLM2 embeddings.
 - **New tokens.** Each of the other tokens gets a sparsemax-weighted mix of the SmolLM2 embeddings of its 50 nearest shared tokens. Nearness is measured in the input-embedding space of Bilge-embedding-1B.
 - **Transformer body.** Unchanged from SmolLM2-360M.

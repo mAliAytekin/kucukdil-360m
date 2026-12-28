@@ -61,7 +61,7 @@ These are the scores of this checkpoint (seed 0). The paper reports means over t
 
 - **Small and briefly trained.** Generated text is often repetitive or wrong.
 - **English got worse.** Turkish training reduced English more than in the tokenizer-transfer model.
-- **Translated benchmarks.** HellaSwag-TR, ARC-TR and PIQA-TR are translations. ARC-TR and Belebele-TR stay close to chance (0.25).
+- **Benchmarks.** ARC-TR and PIQA-TR are translations; ARC-TR was translated automatically. HellaSwag-TR is built from Turkish source texts, with distractors written by a language model. ARC-TR and Belebele-TR stay close to chance (0.25).
 
 ## Links
 

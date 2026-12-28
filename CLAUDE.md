@@ -41,7 +41,7 @@ Training and evaluation run only in Colab; there is no local training environmen
 - **Never upload from `models/`.** The raw tokenizers there prepend BOS id 0 and use the transformers-5-only class `TokenizersBackend`. Always run `python3 scripts/prepare_hf.py` and upload from `hf/`. The user does all uploads.
 - **Data split.** FineWeb-2 tur_Latn documents 0–15,000 are used for pruning frequency counts, and documents 15,000–16,000 are the BPB test set. Training starts after document 20,000. FineWeb-Edu documents 0–500 are the English test set, 500–5,000 are used for counts, and replay starts after document 5,000.
 - **Comparisons use tokenizer-independent measures.** BPB divides by bytes, multiple-choice tasks use `acc_norm` (log-probability per byte), and TurBLiMP is scored length-matched (7 phenomena, 4,680 pairs). Never compare per-token perplexity across tokenizers.
-- **Significance.** Paired item bootstrap with 2,000 resamples. Seeds are averaged per item. The paper reports 80 tests (8 comparisons × 10 measures); the notebook computes 6 comparisons, and the paper adds B vs D-random and B vs D-FOCUS.
+- **Significance.** Paired item bootstrap with 2,000 resamples. Seeds are averaged per item. The notebook and the paper report 80 tests (8 comparisons × 10 measures) in `results/karsilastirmalar.csv`.
 - **Bilge's remote code is never run.** Never set `trust_remote_code` and never use a `modeling_*.py` from the Bilge repo. Download only config, tokenizer and safetensors files.
 - **Secrets.** No token ever goes in code or output. In Colab, read the Hugging Face token from Colab Secrets (`HF_TOKEN` or `HF`).
 
